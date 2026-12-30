@@ -1,0 +1,35 @@
+profileVersion = "v1"
+savefile = "NR0000.co2"
+start_online = true
+disable_arxan = true
+
+[[supports]]
+game = "nightreign"
+
+[[packages]] 
+path = 'mod'
+
+[[natives]] 
+path = 'mod/dll/RewardManager.dll'
+load_early = true
+
+[[natives]] 
+path = 'mod/StormControl.dll'
+load_early = true
+
+[[natives]]
+path = "mod/NightreignFPSFOV.dll"
+load_early = true
+
+[[natives]] 
+path = 'mod/SeamlessCoop/nrsc.dll'
+load_early = true
+
+[[natives]]
+path = "mod/dll/RevenantFix.dll"
+load_after = [{id = "nrsc.dll", optional = false}]
+
+[[natives]]
+path = "mod/Bloodmoon/dll/bloodmoon.dll"
+load_early = true
+load_after = [{id = "nrsc.dll", optional = false}]
